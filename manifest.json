@@ -1,0 +1,10 @@
+{
+  "name": "awesome-os/cas-netboot",
+  "version": "0.1.0",
+  "zone": "boot",
+  "plane": null,
+  "specialize": false,
+  "defaultProfile": "x86_64-v3-b8g_v1@dispatch",
+  "bootSource": "netboot",
+  "abi": "abi/boot.abi"
+}
